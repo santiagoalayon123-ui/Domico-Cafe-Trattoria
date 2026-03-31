@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Descubrí Domico Cafe & Trattoria, el café y restaurante italiano preferido en San Carlos Centro. Platos caseros, café de especialidad, pastelería artesanal y el ambiente más cálido de la ciudad.">
+  <title>Domico Cafe & Trattoria</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="https://raw.githubusercontent.com/lucide-icons/lucide/main/icons/pizza.svg" type="image/svg+xml">
+  <script type="module" src="app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@latest"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@4.0.18/marked.min.js"></script>
+  <script src="https://unpkg.com/@google/model-viewer@1.3.0/dist/model-viewer.min.js"></script>
+</head>
+<body class="min-h-screen bg-beige font-serif">
+  <nav class="flex items-center justify-between px-8 py-4 bg-madera/90 shadow-sm fixed w-full z-50">
+    <div class="flex items-center space-x-3">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=60&q=80" alt="Domico logo" class="h-10 w-10 rounded-full shadow-lg">
+      <span class="text-2xl font-bold text-terra tracking-tight">Domico Cafe & Trattoria</span>
+    </div>
+    <ul class="flex space-x-6 text-lg">
+      <li><button data-nav="inicio" class="nav-link text-green-olive">Inicio</button></li>
+      <li><button data-nav="menu" class="nav-link text-red-ocre">Menú</button></li>
+      <li><button data-nav="sobre" class="nav-link text-madera">Sobre Nosotros</button></li>
+      <li><button data-nav="galeria" class="nav-link text-terra">Galería</button></li>
+      <li><button data-nav="contacto" class="nav-link text-green-olive">Contacto</button></li>
+      <li><button data-nav="reserva" class="nav-link font-bold text-red-ocre border rounded px-3 border-red-ocre">Reserva</button></li>
+    </ul>
+  </nav>
+  <main id="main-content" class="pt-24 pb-12 px-6 mx-auto max-w-5xl transition-all duration-300"></main>
+  <footer class="w-full flex flex-col items-center gap-3 py-7 bg-madera/80 mt-16">
+    <div class="flex space-x-6">
+      <a href="#" id="icon-instagram" class="lucide-icon text-terra" aria-label="Instagram"></a>
+      <a href="#" id="icon-facebook" class="lucide-icon text-madera" aria-label="Facebook"></a>
+      <a href="#" id="icon-whatsapp" class="lucide-icon text-green-olive" aria-label="WhatsApp"></a>
+    </div>
+    <span class="text-beige text-sm">San Martín 329, S3013 San Carlos Centro, Santa Fe · +54 9 342 601-2398</span>
+    <span class="text-terra text-xs">© 2026 Domico Cafe & Trattoria - Un lugar para compartir</span>
+  </footer>
+</body>
+</html>
